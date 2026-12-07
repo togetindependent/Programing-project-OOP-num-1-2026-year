@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            
+             x:Class="LAB_1__OOP.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Button
+             x:Name="ManualNewPageBtn"
+             Text="Open ManualNewPage"
+             SemanticProperties.Hint="Open ManualNewPage"
+             Clicked="OnManualNewPageBtnClicked"
+             HorizontalOptions="Center" />
+
+            <Button
+      x:Name="SecondNewPageBtn"
+      Text="Open SecondNewPage"
+      SemanticProperties.Hint="Open SecondNewPage"
+     Clicked="OnSecondNewPageBtnClicked"
+      HorizontalOptions="Center" />
+
+
+
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a submarine number ten" />
+            <Image
+                 Source="images.jpg"
+                 HeightRequest="185"
+                 Aspect="AspectFit"
+                 SemanticProperties.Description="dot net bot in a submarine number ten" />
+            <Label
+                Text="Hello, Cybernetics!"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Welcome to MAUI excel style app"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Welcome to MAUU excel style app" />
+
+            <Label
+             Text="You can read the insctructions in the Manual button"
+              Style="{StaticResource SubHeadline}"
+             SemanticProperties.HeadingLevel="Level2"
+             SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
+
+            <ListView>
+                <ListView.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>Елемент 1</x:String>
+                        <x:String>Елемент 2</x:String>
+                        <x:String>Елемент 3</x:String>
+                    </x:Array>
+                </ListView.ItemsSource>
+            </ListView>
+
+           <Grid>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <StackLayout Orientation="Horizontal">
+                <Button Text="Зберегти" Clicked="SaveButton_Clicked" />
+                <Button Text="Прочитати" Clicked="ReadButton_Clicked" />
+                 <Button x:Name="ModeBtn" Text="Режим: вираз \ значення" Clicked="ModeButton_Clicked" />
+                 <Button Text="Вийти" Clicked="ExitButton_Clicked" />
+                <Button Text="Порахувати" Clicked="CalculateButton_Clicked" />
+                <Button Text="Довідка" Clicked="HelpButton_Clicked" />
+                <Button Text="Видалити рядок" Clicked="DeleteRowButton_Clicked"/>
+                <Button Text="Додати рядок" Clicked="AddRowButton_Clicked" />
+            </StackLayout>
+            <Entry x:Name="textInput" Placeholder="Введіть текст" Grid.Row="1" Grid.ColumnSpan="2" />
+            
+               <ScrollView Grid.Row="2" Grid.ColumnSpan="2">
+                <Grid x:Name="grid">
+                </Grid>
+            </ScrollView>
+            </Grid>
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Click me" 
+                SemanticProperties.Hint="Counts the number of times you click"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+           
+
+            <Button
+                 x:Name="NewPageBtn"
+                 Text="Open NewPage"
+                SemanticProperties.Hint="Open NewPage"
+                Clicked="OnNewPageBtnClicked"
+                HorizontalOptions="Center" />
+            
+           
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
